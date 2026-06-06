@@ -1,0 +1,97 @@
+{
+  "date": "2026-06-07",
+  "market": "koyambedu",
+  "total_comparisons": 10,
+  "comparisons": [
+    {
+      "name": "Green Chilli",
+      "name_tamil": "பச்சை மிளகாய்",
+      "today_price": 56.0,
+      "yesterday_price": 54.0,
+      "change": 2.0,
+      "change_percent": 3.7,
+      "trend": "up"
+    },
+    {
+      "name": "Tomato",
+      "name_tamil": "தக்காளி",
+      "today_price": 34.0,
+      "yesterday_price": 32.0,
+      "change": 2.0,
+      "change_percent": 6.25,
+      "trend": "up"
+    },
+    {
+      "name": "Cabbage",
+      "name_tamil": "முட்டைக்கோஸ்",
+      "today_price": 28.0,
+      "yesterday_price": 29.0,
+      "change": -1.0,
+      "change_percent": -3.45,
+      "trend": "down"
+    },
+    {
+      "name": "Capsicum",
+      "name_tamil": "குடைமிளகாய்",
+      "today_price": 45.0,
+      "yesterday_price": 46.0,
+      "change": -1.0,
+      "change_percent": -2.17,
+      "trend": "down"
+    },
+    {
+      "name": "Carrot",
+      "name_tamil": "கேரட்",
+      "today_price": 50.0,
+      "yesterday_price": 51.0,
+      "change": -1.0,
+      "change_percent": -1.96,
+      "trend": "down"
+    },
+    {
+      "name": "Cauliflower",
+      "name_tamil": "காலிஃபிளவர்",
+      "today_price": 26.0,
+      "yesterday_price": 27.0,
+      "change": -1.0,
+      "change_percent": -3.7,
+      "trend": "down"
+    },
+    {
+      "name": "Cucumber",
+      "name_tamil": "வெள்ளரிக்காய்",
+      "today_price": 29.0,
+      "yesterday_price": 28.0,
+      "change": 1.0,
+      "change_percent": 3.57,
+      "trend": "up"
+    },
+    {
+      "name": "Onion Big",
+      "name_tamil": "பெரிய வெங்காயம்",
+      "today_price": 25.0,
+      "yesterday_price": 26.0,
+      "change": -1.0,
+      "change_percent": -3.85,
+      "trend": "down"
+    },
+    {
+      "name": "Onion Small",
+      "name_tamil": "சின்ன வெங்காயம்",
+      "today_price": 49.0,
+      "yesterday_price": 48.0,
+      "change": 1.0,
+      "change_percent": 2.08,
+      "trend": "up"
+    },
+    {
+      "name": "Potato",
+      "name_tamil": "உருளைக்கிழங்கு",
+      "today_price": 23.0,
+      "yesterday_price": 24.0,
+      "change": -1.0,
+      "change_percent": -4.17,
+      "trend": "down"
+    }
+  ]
+}

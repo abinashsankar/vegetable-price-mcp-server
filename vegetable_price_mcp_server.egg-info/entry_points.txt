@@ -1,0 +1,2 @@
+[console_scripts]
+vegetable-price-mcp-server = src.server:main

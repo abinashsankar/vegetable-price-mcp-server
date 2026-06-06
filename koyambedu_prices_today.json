@@ -1,0 +1,380 @@
+[
+  {
+    "name": "Onion Big",
+    "avg_price": 25.0,
+    "min_price": 30.0,
+    "max_price": 38.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Onion Small",
+    "avg_price": 49.0,
+    "min_price": 59.0,
+    "max_price": 74.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Tomato",
+    "avg_price": 34.0,
+    "min_price": 41.0,
+    "max_price": 51.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Green Chilli",
+    "avg_price": 56.0,
+    "min_price": 67.0,
+    "max_price": 84.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Beetroot",
+    "avg_price": 39.0,
+    "min_price": 47.0,
+    "max_price": 59.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Potato",
+    "avg_price": 23.0,
+    "min_price": 28.0,
+    "max_price": 35.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Raw Banana",
+    "avg_price": 8.0,
+    "min_price": 10.0,
+    "max_price": 12.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Amaranth Leaves",
+    "avg_price": 9.0,
+    "min_price": 11.0,
+    "max_price": 14.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Amla",
+    "avg_price": 70.0,
+    "min_price": 84.0,
+    "max_price": 105.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Ash gourd",
+    "avg_price": 18.0,
+    "min_price": 22.0,
+    "max_price": 27.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Baby Corn",
+    "avg_price": 43.0,
+    "min_price": 52.0,
+    "max_price": 65.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Banana Flower",
+    "avg_price": 20.0,
+    "min_price": 24.0,
+    "max_price": 30.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Capsicum",
+    "avg_price": 45.0,
+    "min_price": 54.0,
+    "max_price": 68.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Bitter Gourd",
+    "avg_price": 40.0,
+    "min_price": 48.0,
+    "max_price": 60.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Bottle Gourd",
+    "avg_price": 36.0,
+    "min_price": 43.0,
+    "max_price": 54.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Butter Beans",
+    "avg_price": 40.0,
+    "min_price": 48.0,
+    "max_price": 60.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Broad Beans",
+    "avg_price": 41.0,
+    "min_price": 49.0,
+    "max_price": 62.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Cabbage",
+    "avg_price": 28.0,
+    "min_price": 34.0,
+    "max_price": 42.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Carrot",
+    "avg_price": 50.0,
+    "min_price": 60.0,
+    "max_price": 75.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Cauliflower",
+    "avg_price": 26.0,
+    "min_price": 31.0,
+    "max_price": 39.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Cluster beans",
+    "avg_price": 43.0,
+    "min_price": 52.0,
+    "max_price": 65.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Coconut",
+    "avg_price": 64.0,
+    "min_price": 77.0,
+    "max_price": 96.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Colocasia Leaves",
+    "avg_price": 18.0,
+    "min_price": 22.0,
+    "max_price": 27.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Colocasia",
+    "avg_price": 29.0,
+    "min_price": 35.0,
+    "max_price": 44.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Coriander Leaves",
+    "avg_price": 11.0,
+    "min_price": 13.0,
+    "max_price": 17.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Corn",
+    "avg_price": 27.0,
+    "min_price": 32.0,
+    "max_price": 41.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Cucumber",
+    "avg_price": 29.0,
+    "min_price": 35.0,
+    "max_price": 44.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Curry Leaves",
+    "avg_price": 35.0,
+    "min_price": 42.0,
+    "max_price": 53.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Dill Leaves",
+    "avg_price": 9.0,
+    "min_price": 11.0,
+    "max_price": 14.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Drumsticks",
+    "avg_price": 50.0,
+    "min_price": 60.0,
+    "max_price": 75.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Brinjal",
+    "avg_price": 31.0,
+    "min_price": 37.0,
+    "max_price": 47.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Brinjal",
+    "avg_price": 37.0,
+    "min_price": 44.0,
+    "max_price": 56.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Elephant Yam",
+    "avg_price": 37.0,
+    "min_price": 44.0,
+    "max_price": 56.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Fenugreek Leaves",
+    "avg_price": 16.0,
+    "min_price": 19.0,
+    "max_price": 24.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "French Beans",
+    "avg_price": 68.0,
+    "min_price": 82.0,
+    "max_price": 102.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Garlic",
+    "avg_price": 121.0,
+    "min_price": 145.0,
+    "max_price": 182.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Ginger",
+    "avg_price": 84.0,
+    "min_price": 101.0,
+    "max_price": 126.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Onion Green",
+    "avg_price": 32.0,
+    "min_price": 38.0,
+    "max_price": 48.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Green Peas",
+    "avg_price": 38.0,
+    "min_price": 46.0,
+    "max_price": 57.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Ivy Gourd",
+    "avg_price": 30.0,
+    "min_price": 36.0,
+    "max_price": 45.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Lemon",
+    "avg_price": 130.0,
+    "min_price": 156.0,
+    "max_price": 195.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Mango Raw",
+    "avg_price": 18.0,
+    "min_price": 22.0,
+    "max_price": 27.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Mint Leaves",
+    "avg_price": 5.0,
+    "min_price": 6.0,
+    "max_price": 8.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Mushroom",
+    "avg_price": 90.0,
+    "min_price": 108.0,
+    "max_price": 135.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Mustard Leaves",
+    "avg_price": 16.0,
+    "min_price": 19.0,
+    "max_price": 24.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Ladies Finger",
+    "avg_price": 39.0,
+    "min_price": 47.0,
+    "max_price": 59.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Pumpkin",
+    "avg_price": 21.0,
+    "min_price": 25.0,
+    "max_price": 32.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Radish",
+    "avg_price": 39.0,
+    "min_price": 47.0,
+    "max_price": 59.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Ridge Gourd",
+    "avg_price": 37.0,
+    "min_price": 44.0,
+    "max_price": 56.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Shallot",
+    "avg_price": 35.0,
+    "min_price": 42.0,
+    "max_price": 53.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Snake Gourd",
+    "avg_price": 41.0,
+    "min_price": 49.0,
+    "max_price": 62.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Sorrel Leaves",
+    "avg_price": 16.0,
+    "min_price": 19.0,
+    "max_price": 24.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Spinach",
+    "avg_price": 11.0,
+    "min_price": 13.0,
+    "max_price": 17.0,
+    "unit": "1kg"
+  },
+  {
+    "name": "Sweet Potato",
+    "avg_price": 34.0,
+    "min_price": 41.0,
+    "max_price": 51.0,
+    "unit": "1kg"
+  }
+]
